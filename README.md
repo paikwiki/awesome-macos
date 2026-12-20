@@ -20,6 +20,7 @@
 - [PhotoScape X](http://x.photoscape.org/) :camera:
 - [Sequel Pro](https://www.sequelpro.com/) :floppy_disk:
 - [Recasto](https://apps.apple.com/kr/app/recasto-convert-pdf-to-images-images-to-pdf/id1144192021) :books:
+- [ReMynd](https://remyndai.com/) :memo:
 - [Rectangle](https://rectangleapp.com) :eyeglasses:
 - [Telegram](https://telegram.org/) :speech_balloon:
 - [Tunnelbear](https://www.tunnelbear.com/) :airplane:
